@@ -278,27 +278,3 @@ LocalPilot/
 ├── .gitignore
 └── README.md
 ```
-
-Runtime data such as the SQLite database and ChromaDB collection is created locally when the application runs. These generated data files should not be committed to the repository.
-
-## Current Scope and Limitations
-
-- The project currently provides a backend API; a separate frontend is not included.
-- The agent supports one MCP tool call per request in the current implementation.
-- The agent connects to the MCP server at `http://127.0.0.1:8001/mcp`.
-- PDF ingestion currently extracts text PDFs; OCR for scanned PDFs is not implemented.
-- The document RAG service currently uses the local Ollama defaults described above.
-- The project manages tasks; scheduled reminders and notification delivery are not currently implemented.
-
-## Future Improvements
-
-- Add a web-based chat and task dashboard.
-- Add automated tests for API routes, agent tool selection, and document retrieval.
-- Support OCR for scanned PDFs.
-- Add configurable model and embedding settings for the RAG service.
-- Support multi-step and multiple tool calls in a single agent turn.
-- Add scheduled reminders and notification integrations.
-
-## License
-
-No license has been added yet. Add a license file before presenting the project as open source for reuse by others.
