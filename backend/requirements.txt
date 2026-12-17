@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pytest
+httpx
+mcp[cli]>=2,<3
+chromadb
+pymupdf
+python-multipart
